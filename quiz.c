@@ -97,6 +97,17 @@ int main (){
                         printf("VOCE PREFERE LEVAR MADEIRA ATE EM TUPI, OU FERRO ATE EM JUAR?");
                         printf("\n1-Em Tupi\n2-Em Juar\n");
                         scanf("%d", &p3);
+
+                            if (p3 == 1)
+                {
+                    printf("\nPARABENS POR TERMINAR O QUIZ %s!!!\n SEU PREMIO É:\n LEVAR MADEIRA ATE EM TUPI(safada)\n", nome);
+                }
+
+                else if (p3 == 2)
+                {
+                    printf("\nPARABENS POR TERMINAR O QUIZ %s!!!\n SEU PREMIO É:\n LEVAR FERRO ATE EM JUAR(safada)\n", nome);
+
+                }
                     }
                     
                 }
